@@ -1,5 +1,5 @@
 name: "Olm Add-on"
-version: "0.24.1"
+version: "0.24.2"
 slug: "olm"
 description: "Runs Olm (pangolin-cli) inside Home Assistant OS"
 icon: "icon.png"
